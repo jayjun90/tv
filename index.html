@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>보건복지부 | 국민건강과 사회복지를 위한 정보포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span class="gov-badge">대한민국 정부 대표 보건복지 정보포털</span>
+      <div class="utility-links">
+        <span>보건복지상담센터 <strong>☎ 129</strong></span>
+        <a href="#services">자주 찾는 서비스</a>
+        <a href="#news">알림·소식</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="보건복지부 홈">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <circle cx="20" cy="20" r="18" fill="#0B4B8C" />
+            <path d="M20 9C14.5 9 10 13.5 10 19C10 25.5 20 32 20 32C20 32 30 25.5 30 19C30 13.5 25.5 9 20 9Z" fill="#ffffff" opacity="0.92"/>
+            <path d="M20 13.5V23.5M15 18.5H25" stroke="#0B4B8C" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">보건복지부</span>
+          <span class="logo-sub">Ministry of Health and Welfare</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#duties">주요 업무</a>
+        <a href="#lifecycle">생애주기별 복지</a>
+        <a href="#services">자주 찾는 서비스</a>
+        <a href="#news">알림·소식</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-tag">국민과 함께하는 행복한 복지</span>
+        <h1>국민의 건강과 행복한 삶을<br />지키는 보건복지부</h1>
+        <p class="hero-desc">
+          보건의료 정책부터 생애주기별 맞춤형 복지까지, 국민이 필요로 하는
+          보건복지부와 산하 기관의 주요 업무와 지원 제도를 한눈에 확인하세요.
+        </p>
+
+        <form class="hero-search" id="searchForm" role="search">
+          <label for="searchInput" class="sr-only">정책 및 서비스 검색</label>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="찾으시는 복지 제도나 보건 정책을 입력하세요 (예: 부모급여, 기초연금, 응급의료)"
+            autocomplete="off"
+          />
+          <button type="submit">검색</button>
+        </form>
+        <div id="searchFeedback" class="search-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="hero-quick-cards">
+        <div class="quick-card">
+          <span class="quick-icon">🏥</span>
+          <div>
+            <h3>필수·응급의료</h3>
+            <p>언제 어디서나 안심할 수 있는 지역 완결형 의료체계</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon">🤝</span>
+          <div>
+            <h3>약자복지 강화</h3>
+            <p>기초생활보장 및 위기가구 긴급복지 지원</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon">👶</span>
+          <div>
+            <h3>저출산·아동 지원</h3>
+            <p>부모급여, 아동수당, 믿고 맡기는 보육 환경</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon">🌿</span>
+          <div>
+            <h3>노후·건강 보장</h3>
+            <p>기초연금, 노인장기요양보험 및 건강보험</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Duties Section -->
+  <section id="duties" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">CORE DUTIES</span>
+          <h2>보건복지부 주요 업무</h2>
+        </div>
+        <p class="section-subtitle">카테고리를 선택하여 분야별 핵심 정책과 추진 과제를 확인하세요.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="주요 업무 분야">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-category="all">전체</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="health">보건의료</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="welfare">사회복지</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="family">인구·아동·가족</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="senior">노인·장애인</button>
+      </div>
+
+      <div class="cards-grid" id="dutiesGrid">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Life-Cycle Welfare Finder -->
+  <section id="lifecycle" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">LIFE-CYCLE WELFARE</span>
+          <h2>생애주기별 맞춤 복지 안내</h2>
+        </div>
+        <p class="section-subtitle">나이와 상황에 맞는 복지 제도를 선택해 보세요.</p>
+      </div>
+
+      <div class="lifecycle-pills" role="tablist" aria-label="생애주기 선택">
+        <button class="pill-btn active" data-stage="infant">임신·출산·영유아</button>
+        <button class="pill-btn" data-stage="youth">아동·청소년·청년</button>
+        <button class="pill-btn" data-stage="adult">중장년·위기가구</button>
+        <button class="pill-btn" data-stage="senior">어르신</button>
+        <button class="pill-btn" data-stage="disability">장애인</button>
+      </div>
+
+      <div class="lifecycle-grid" id="lifecycleGrid">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">POPULAR SERVICES</span>
+          <h2>자주 찾는 대국민 서비스</h2>
+        </div>
+        <p class="section-subtitle">국민이 가장 많이 이용하는 핵심 온라인·전화 서비스입니다.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-top">
+            <span class="service-badge">복지 신청</span>
+            <h3>복지로 (온라인 복지포털)</h3>
+          </div>
+          <p>기초생활보장, 아동수당, 부모급여, 기초연금 등 다양한 복지 서비스를 온라인으로 간편하게 신청하고 모의계산할 수 있습니다.</p>
+          <button class="text-btn" data-service="bokjiro">이용 안내 보기 →</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-top">
+            <span class="service-badge">24시간 상담</span>
+            <h3>보건복지상담센터 (☎ 129)</h3>
+          </div>
+          <p>긴급복지지원, 위기가구 신고, 건강보험·연금·아동학대 등 보건복지 전반에 대한 전문 상담을 연중무휴 제공합니다.</p>
+          <button class="text-btn" data-service="call129">상담 안내 보기 →</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-top">
+            <span class="service-badge">응급·진료</span>
+            <h3>응급의료포털 (E-Gen)</h3>
+          </div>
+          <p>주변 응급실 실시간 병상 정보, 야간·휴일 진료 병의원 및 약국 찾기 서비스를 제공합니다.</p>
+          <button class="text-btn" data-service="egen">이용 안내 보기 →</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-top">
+            <span class="service-badge">건강·연금</span>
+            <h3>국민건강보험 · 국민연금</h3>
+          </div>
+          <p>건강검진 대상 조회, 본인부담상한제 환급, 노령연금 예상 수령액 조회 등 사회보험 서비스를 안내합니다.</p>
+          <button class="text-btn" data-service="insurance">이용 안내 보기 →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News & Announcements -->
+  <section id="news" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">NEWS & NOTICES</span>
+          <h2>주요 알림 · 정책 소식</h2>
+        </div>
+        <p class="section-subtitle">국민 생활과 밀접한 보건복지부 최신 정책 소식입니다.</p>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>보건복지부</strong>
+        <p>세종특별자치시 도움4로 13 (어진동) 정부세종청사 10동</p>
+        <p>보건복지상담센터: ☎ 129 (연중무휴 24시간 긴급·위기상담)</p>
+      </div>
+      <div class="footer-meta">
+        <p>본 포털은 보건복지부 주요 업무 안내를 위해 제작된 정보전달 포털입니다.</p>
+        <p class="copyright">© Ministry of Health and Welfare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <span class="modal-badge" id="modalBadge">분류</span>
+        <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      </div>
+      <h3 id="modalTitle">제목</h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-details" id="modalDetails"></div>
+      <div class="modal-footer">
+        <button class="btn-primary" id="modalConfirm">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
